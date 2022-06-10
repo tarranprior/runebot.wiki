@@ -9,4 +9,4 @@ RottenSoup is a feature-rich Discord tool which scrapes, pulls and displays info
 <a href="https://github.com/tarranprior/discord-rotten-soup/blob/main/LICENSE">![License](https://img.shields.io/badge/license-CC%20BY%20NC%20SA%203.0-7289da?style=for-the-badge)</p></a>
 
 ## Bot Usage
-To get started with bot usage and commands, visit the [Usage](#) page.
+To get started with bot usage and commands, visit the [Usage](https://github.com/tarranprior/discord-rotten-soup/wiki/Usage) page.

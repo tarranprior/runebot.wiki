@@ -1,5 +1,3 @@
-# Usage
-
 ## Bot Configuration
 By default, the bot's prefix is set to `!`.
 
